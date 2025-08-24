@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Especializado</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+
+        .turismo-section {
+            width: 100%;
+            height: 460px;
+            display: flex;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .left-column {
+            width: 33.33%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cruise-section {
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('img/bodas_de_destino_tusanagustin_007.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 20px;
+        }
+
+        .cruise-tag {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .castle-section {
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('img/bodas_de_destino_tusanagustin_008.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 20px;
+        }
+
+        .castle-tag {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .center-column {
+            width: 33.33%;
+            height: 100%;
+            background: linear-gradient(135deg, #5CBDB4 0%, #4A9B8E 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 50px 40px;
+            color: white;
+            position: relative;
+        }
+
+        .dropdown-icon {
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 8px solid white;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: 400;
+            margin-bottom: 15px;
+            opacity: 1;
+            color: white;
+        }
+
+        .main-title {
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 0.9;
+            margin-bottom: 25px;
+            color: #2C5530;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 35px;
+            opacity: 1;
+            max-width: 300px;
+            color: white;
+        }
+
+        .cta-button {
+            background: white;
+            color: #4A9B8E;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .right-column {
+            width: 33.33%;
+            height: 100%;
+            position: relative;
+        }
+
+        .beach-section {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('img/bodas_de_destino_tusanagustin_009.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-end;
+            padding: 30px;
+        }
+
+        .beach-tag {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+            text-align: center;
+            line-height: 1.3;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .turismo-section {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .left-column,
+            .center-column,
+            .right-column {
+                width: 100%;
+            }
+
+            .left-column {
+                height: 300px;
+            }
+
+            .center-column {
+                padding: 30px 20px;
+            }
+
+            .main-title {
+                font-size: 36px;
+            }
+
+            .right-column {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="turismo-section">
+        <div class="left-column">
+            <div class="cruise-section">
+                <div class="cruise-tag">Lunas de Miel</div>
+            </div>
+            <div class="castle-section">
+                <div class="castle-tag">Excursiones de 15 años</div>
+            </div>
+        </div>
+        
+        <div class="center-column">
+            <div class="dropdown-icon"></div>
+            <div class="subtitle">Conoce Nuestros Planes de</div>
+            <h2 class="main-title">Turismo<br>Especializado</h2>
+            <p class="description">Descubre destinos increíbles. Lunas de miel, Excursiones de 15 años y más. Explora nuestros paquetes turísticos ¡Vive la aventura!</p>
+            <button class="cta-button">Ver más</button>
+        </div>
+        
+        <div class="right-column">
+            <div class="beach-section">
+                <div class="beach-tag">Destinos nacionales e<br>internacionales</div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
